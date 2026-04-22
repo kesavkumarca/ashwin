@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ashwin A - DevOps-focused MCA Student | Cloud Computing | AWS | Technical Intern at SUN TV Network">
+
+    <!-- Open Graph / Social Sharing Preview -->
+    <meta property="og:title" content="Ashwin A | DevOps & Cloud | Portfolio">
+    <meta property="og:description" content="DevOps-focused MCA student skilled in AWS, Linux, CI/CD pipelines and cloud computing.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/9fc6410222.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Ashwin A | DevOps & Cloud | Portfolio</title>
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Background decorative elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+
+    <!--Navbar-->
+    <nav>
+        <div class="logo">
+            <a href="index.html">Ash<span>win</span></a>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/Ashwin-A" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="mailto:aashwin200803@gmail.com" class="btn-primary">
+                Reach Out <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <main>
+        <!--Hero Section-->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="badge-row">
+                    <span class="avail-dot"></span>
+                    <span class="badge">Open to Opportunities</span>
+                </div>
+                <h1>Hi, I&apos;m <span class="gradient-text">Ashwin</span></h1>
+                <p class="typewriter-line">
+                    <span id="typewriter"></span><span class="tw-cursor">|</span>
+                </p>
+                <p class="hero-desc">DevOps-focused MCA student with a strong foundation in cloud computing, automation, and system optimization. Experienced in AWS services, Linux environments, and building scalable applications. Passionate about CI/CD pipelines and modern DevOps practices.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-secondary">View Projects</a>
+                    <a href="#experience" class="btn-secondary">Experience</a>
+                    <a href="Ashwin_Resume-New.pdf" download class="btn-primary">
+                        <i class="fa-solid fa-download"></i> Download CV
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- Placeholder avatar when no photo is available -->
+                    <div class="avatar-placeholder">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+                <div class="hero-badge-float badge-aws">
+                    <i class="fa-brands fa-aws"></i> AWS
+                </div>
+                <div class="hero-badge-float badge-docker">
+                    <i class="fa-brands fa-docker"></i> Docker
+                </div>
+            </div>
+        </section>
+
+        <!--Experience Section-->
+        <section class="experience" id="experience">
+            <div class="section-heading">
+                <h2>My <span class="gradient-text">Experience</span></h2>
+                <p>Hands-on internship and academic exposure</p>
+            </div>
+
+            <div class="exp-card">
+                <div class="exp-header">
+                    <div>
+                        <h3>Technical Intern <span class="exp-badge">Internship</span></h3>
+                        <span class="exp-company"><i class="fa-solid fa-building"></i> SUN TV Network</span>
+                    </div>
+                    <span class="date">Dec 2025 &ndash; Mar 2026</span>
+                </div>
+                <ul class="exp-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Worked as a Technical Intern gaining exposure to large-scale broadcast infrastructure and systems.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Collaborated with the technical team on real-world operational tasks in a professional media environment.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Applied academic knowledge of DevOps and cloud computing principles in an enterprise setting.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!--Skills Section-->
+        <section class="skills" id="skills">
+            <div class="section-heading">
+                <h2>Tech <span class="gradient-text">Skills</span></h2>
+                <p>Languages, tools, and platforms I work with</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-java" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>Java</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-python" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>Python</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-database" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>SQL</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-aws" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>AWS</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-docker" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>Docker</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-linux" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>Linux</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-git-alt" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>Git</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-code" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>C#</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-infinity" style="font-size:48px; color: var(--accent-color);"></i>
+                    <span>CI/CD Pipelines</span>
+                </div>
+            </div>
+
+            <!-- Softwares sub-section -->
+            <div class="tools-row">
+                <span class="tool-chip"><i class="fa-brands fa-microsoft"></i> VS Code</span>
+                <span class="tool-chip"><i class="fa-solid fa-database"></i> MS SQL</span>
+                <span class="tool-chip"><i class="fa-solid fa-circle-dot"></i> MySQL Workbench</span>
+                <span class="tool-chip"><i class="fa-solid fa-e"></i> Eclipse</span>
+            </div>
+        </section>
+
+        <!--Projects Section-->
+        <section class="projects" id="projects">
+            <div class="section-heading">
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>What I&apos;ve built and explored</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <div class="project-info">
+                        <h3>Payment System using Blockchain</h3>
+                        <p>Decentralized peer-to-peer transactions with high security, transparency, and immutability. Integrated Firebase for authentication and real-time database management, leveraging Moralis Web3 for seamless blockchain interaction and cross-chain compatibility.</p>
+                        <div class="project-tags">
+                            <span class="tag">Blockchain</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Moralis Web3</span>
+                            <span class="tag">Decentralized</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+                    <div class="project-info">
+                        <h3>ML-Based DeepFake Identification System</h3>
+                        <p>A machine learning–based system to detect deepfake and manipulated images on social media by analyzing visual inconsistencies and authenticity patterns. Deep learning models classify real vs fake media, enhancing digital identity verification.</p>
+                        <div class="project-tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Computer Vision</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="project-info">
+                        <h3>Student Management Portal</h3>
+                        <p>A full-featured portal with CRUD operations and an admin panel to create, manage, and update student and professor accounts. Designed for ease of use with role-based access control.</p>
+                        <div class="project-tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">MS SQL</span>
+                            <span class="tag">CRUD</span>
+                            <span class="tag">Admin Panel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Certifications Section-->
+        <section class="certifications" id="certifications">
+            <div class="section-heading">
+                <h2>My <span class="gradient-text">Certifications</span></h2>
+                <p>Credentials and ongoing learning</p>
+            </div>
+
+            <div class="certs-grid">
+                <div class="cert-card pursuing">
+                    <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+                    <div class="cert-info">
+                        <h3>AWS Certified Cloud Practitioner</h3>
+                        <span class="cert-level">Foundational</span>
+                        <span class="cert-status pursuing-badge">Pursuing</span>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-solid fa-infinity"></i></div>
+                    <div class="cert-info">
+                        <h3>Introduction to DevOps</h3>
+                        <span class="cert-level">Professional Development</span>
+                        <span class="cert-status completed-badge">Completed</span>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-brands fa-docker"></i></div>
+                    <div class="cert-info">
+                        <h3>Docker Essentials</h3>
+                        <span class="cert-level">Professional Development</span>
+                        <span class="cert-status completed-badge">Completed</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Contact Section-->
+        <section class="contact" id="contact">
+            <div class="contact-card">
+                <h2>Ready to <span class="gradient-text">Connect?</span></h2>
+                <p>Looking for DevOps, Cloud, or Software Engineering opportunities. Let&apos;s talk.</p>
+                <div class="contact-info">
+                    <a href="mailto:aashwin200803@gmail.com" class="contact-item">
+                        <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span>Email Me</span>
+                            <strong>aashwin200803@gmail.com</strong>
+                        </div>
+                    </a>
+                    <a href="tel:+917904003772" class="contact-item">
+                        <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <span>Call Me</span>
+                            <strong>+91 79040 03772</strong>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/Ashwin-A" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="icon-box"><i class="fa-brands fa-linkedin"></i></div>
+                        <div>
+                            <span>LinkedIn</span>
+                            <strong>linkedin.com/in/Ashwin A</strong>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Contact Form — sends via WhatsApp -->
+                <form class="contact-form" id="whatsappForm">
+                    <h3>Send a Message</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="wf-name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="wf-email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="wf-message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary form-submit">
+                        <i class="fa-brands fa-whatsapp"></i> Send on WhatsApp
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ashwin A. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/917904003772" target="_blank" rel="noopener noreferrer" class="floating-cta floating-wa" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // ---- Scroll Progress Bar ----
+        var progressBar = document.getElementById('scrollProgress');
+
+        // ---- Active Nav Highlighting ----
+        var sections = document.querySelectorAll('section[id]');
+        var navLinkEls = document.querySelectorAll('.nav-link');
+
+        function updateActiveNav() {
+            var current = '';
+            sections.forEach(function(section) {
+                if (window.scrollY >= section.offsetTop - 120) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinkEls.forEach(function(link) {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // ---- Reveal on Scroll ----
+        function reveal() {
+            var reveals = document.querySelectorAll('.skill-card, .contact-card, .exp-card, .project-card, .cert-card');
+            for (var i = 0; i < reveals.length; i++) {
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < window.innerHeight - 100) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+
+        // Combined scroll handler
+        window.addEventListener('scroll', function() {
+            var scrollTop = document.documentElement.scrollTop;
+            var scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            progressBar.style.width = (scrollTop / scrollHeight * 100) + '%';
+            updateActiveNav();
+            reveal();
+        });
+
+        setTimeout(reveal, 100);
+        updateActiveNav();
+
+        // ---- Hamburger Menu ----
+        var hamburger = document.getElementById('hamburger');
+        var navLinksContainer = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', function() {
+            navLinksContainer.classList.toggle('open');
+            hamburger.classList.toggle('open');
+        });
+
+        navLinkEls.forEach(function(link) {
+            link.addEventListener('click', function() {
+                navLinksContainer.classList.remove('open');
+                hamburger.classList.remove('open');
+            });
+        });
+
+        // ---- Typewriter Effect ----
+        var roles = ['DevOps Engineer', 'Cloud Practitioner', 'MCA Student', 'Technical Intern'];
+        var roleIndex = 0, charIndex = 0, isDeleting = false;
+
+        function typeEffect() {
+            var current = roles[roleIndex];
+            var el = document.getElementById('typewriter');
+
+            if (isDeleting) {
+                el.textContent = current.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                el.textContent = current.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === current.length) {
+                setTimeout(function() { isDeleting = true; typeEffect(); }, 1800);
+                return;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+            }
+
+            setTimeout(typeEffect, isDeleting ? 55 : 100);
+        }
+
+        typeEffect();
+
+        // ---- WhatsApp Contact Form ----
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var name    = document.getElementById('wf-name').value.trim();
+            var email   = document.getElementById('wf-email').value.trim();
+            var message = document.getElementById('wf-message').value.trim();
+            var text = '*Portfolio Enquiry*' +
+                       '%0A%0A*Name:* ' + encodeURIComponent(name) +
+                       '%0A*Email:* ' + encodeURIComponent(email) +
+                       '%0A%0A*Message:*%0A' + encodeURIComponent(message);
+            window.open('https://wa.me/917904003772?text=' + text, '_blank');
+        });
+    </script>
+</body>
+</html>
